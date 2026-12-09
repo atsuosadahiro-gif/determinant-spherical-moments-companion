@@ -1,22 +1,29 @@
-determinant-spherical-moments-companion
+# Section361-P1 — Computational Companion
 
-Computational companion to Atsuo Sadahiro, Sharp rational reconstruction of determinant-weighted complex spherical moments.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24890474.svg)](https://doi.org/10.5281/zenodo.24890474)
 
-Associated paper
+Companion to Atsuo Sadahiro, *Sharp rational reconstruction of determinant-weighted complex spherical moments*.
 
-"Hexagon preprint 2612.00544v1" (https://hexagonmath.org/2612.00544v1)
+- Preprint: [Hexagon 2612.00544v1](https://hexagonmath.org/2612.00544v1)
+- Version: v1.0.0
+- ORCID: 0009-0007-0245-0426
+- Zenodo DOI: 10.5281/zenodo.24890474
 
-Computational verification
+## Reproducibility
 
-- Basis and rank checks
-- Polynomial identities
-- Exact rational interpolation
-- Phase integration checks
+Download the computational companion from the GitHub Releases page or Zenodo.
 
-These checks support the mathematical analysis but do not constitute formal proof verification or independent human peer review.
+- Basis and rank checks: 596
+- Polynomial comparisons: 23,334
+- Phase integration and rational interpolation checks: 90,174
+- Total: 114,104 finite checks
 
-Software
+## Scope and License
 
-The computational companion v1.0.0 is being prepared for release.
+Finite computational checks do not constitute formal proof verification or independent human expert peer review.
 
-The associated preprint is licensed under CC BY 4.0.
+Generative AI was extensively used.
+Historical priority is not established.
+
+- Software: MIT
+- Manuscript: CC BY 4.0
